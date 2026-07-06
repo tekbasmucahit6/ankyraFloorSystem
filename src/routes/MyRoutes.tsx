@@ -7,8 +7,7 @@ export default function MyRoutes() {
     <div>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<h1>Home</h1>} />
-          <Route path="/take-label" element={<TakeLabelSystemScreen />} />
+          <Route path="/" element={<TakeLabelSystemScreen />} />
           <Route element={<ProcessLabelsScreen />} path="/process-labels" />
         </Routes>
       </BrowserRouter>
