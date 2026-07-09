@@ -3,7 +3,7 @@ import Layouts from './layouts/Layouts'
 
 export default function App() {
   return (
-    <div className='w-full h-full'>
+    <div className='w-screen h-screen'>
       <Layouts />
     </div>
   )
